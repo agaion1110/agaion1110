@@ -1,5 +1,4 @@
-# 🐍 欢迎来到初出茅庐小白的Profile
-![snake gif](# Willin　/　AI × Frontend
+# Willin　/　AI × Frontend
 
 **Vibe Coding · Agent Workflows · TypeScript & Vue**
 
@@ -23,7 +22,8 @@
 
 </details>
 
-)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+  <img alt="GitHub contributions in 3D" src="./profile-3d-contrib/profile-green.svg" width="100%">
+</picture>
 
-## 🚀 技能
-[![My Skills](https://skillicons.dev/icons?i=vite,vue,webpack,js,ts,c)](https://github.com/agaion1110)
